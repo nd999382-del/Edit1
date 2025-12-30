@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tap</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: black;
+  color: white;
+  font-size: 24px;
+}
+</style>
+</head>
+<body ontouchstart="playSound()" onclick="playSound()">
+
+<audio id="audio" src="sound.mp3" preload="auto"></audio>
+
+<p>Нажми на экран</p>
+
+<script>
+function playSound() {
+  let audio = document.getElementById("audio");
+  audio.volume = 1.0;
+  audio.play();
+}
+</script>
+
+</body>
+</html>
